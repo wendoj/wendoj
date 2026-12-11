@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">wendo's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 218, Total Commits  (last year) : 1204, Total PRs: 82, Total Issues: 11, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 218, Total Commits  (last year) : 1261, Total PRs: 88, Total Issues: 11, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 78.76762278622604;
+        stroke-dashoffset: 76.94122361699029;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >1.2k</text>
+      >1.3k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >82</text>
+      >88</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
